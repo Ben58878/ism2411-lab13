@@ -1,3 +1,12 @@
-.venv/
+# Python files
 __pycache__/
+*.py[codz]
 *.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Other files
+.DS_Store

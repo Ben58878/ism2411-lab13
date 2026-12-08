@@ -1,29 +1,25 @@
+# ISM 2411 - Lab 13: Retail Sales Explorer
 
-# ISM2411 Lab 13 — First DataFrame — Retail Sales Explorer
-
-Name: Ben
-
-## Description
-This project uses Python and pandas to explore a retail sales dataset containing 5,000 orders.
+## Project Overview
+This project uses Python and pandas to explore a retail sales dataset containing 5,000 records.
 
 ## Exercises Completed
-1. Load and inspect the retail sales dataset.
-2. Filter sales by the South region.
-3. Find the top five sales by revenue.
-4. Filter South region sales with revenue above $1,000.
-5. Create a per-unit revenue column.
-6. Identify unique regions and count their records.
-7. Select specific DataFrame columns.
-8. Save the explored DataFrame to a CSV file.
+1. Loaded and inspected the retail sales dataset.
+2. Filtered sales from the South region.
+3. Identified the top 5 revenue records.
+4. Filtered South region sales with revenue greater than $1,000.
+5. Calculated per-unit revenue and its average.
+6. Identified unique regions and counted records by region.
+7. Selected the region, product, and revenue columns.
+8. Saved the explored dataset to `data/explored.csv`.
+
+## Files
+- `explore.py` - Python code for all eight exercises.
+- `data/retail_sales.csv` - Original retail sales dataset.
+- `data/explored.csv` - Exported dataset from Exercise 8.
 
 ## How to Run
-Run this command in the terminal:
+Run the following command from the project folder:
 
 ```bash
 ./.venv/bin/python explore.py
-```
-
-## Files
-- explore.py: Python code for all eight exercises.
-- data/retail_sales.csv: Original retail sales dataset.
-- data/explored.csv: Explored dataset with the new per_unit column.
